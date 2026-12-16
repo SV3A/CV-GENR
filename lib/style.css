@@ -1,0 +1,290 @@
+:root {
+  --accent: #0d6e7a;
+  --ink: #14232f;
+  --text: #2b3640;
+  --muted: #6b7782;
+  --rule: #dfe5ea;
+  --side-bg: #f3f6f8;
+  --head-bg: #13242f;
+  --head-text: #e9eef2;
+  --side-w: 60mm;
+  --pad: 9mm;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { background: #d7dde2; }
+
+body {
+  font-family: "Helvetica Neue", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.38;
+  color: var(--text);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+strong { color: var(--ink); }
+
+.page {
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  overflow: hidden;
+  margin: 10mm auto;
+  background: #fff;
+  box-shadow: 0 2mm 8mm rgba(0, 0, 0, .18);
+  display: grid;
+  grid-template-columns: var(--side-w) 1fr;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+.page:not(.first) { grid-template-rows: minmax(0, 1fr); }
+.page:not(.first) .side, .page:not(.first) .main { padding-top: 9mm; }
+
+.folio {
+  position: absolute; right: var(--pad); bottom: 3.2mm;
+  font-size: 6.8pt; color: var(--muted); letter-spacing: .04em;
+}
+
+/* Header */
+
+.top {
+  grid-column: 1 / -1;
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: var(--side-w) 1fr;
+  align-items: center;
+  padding: 7mm 0 7mm;
+  background: var(--head-bg);
+  color: var(--head-text);
+}
+
+.photo {
+  justify-self: center;
+  width: 31mm; height: 31mm;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+}
+
+.intro { position: relative; padding: 0 var(--pad) 0 0; }
+.top:not(:has(.photo)) .intro { grid-column: 1 / -1; padding-left: var(--pad); }
+
+h1 {
+  font-size: 18pt;
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  color: #fff;
+}
+
+.jobtitle {
+  margin-top: 1.2mm;
+  font-size: 10.5pt;
+  font-weight: 500;
+  letter-spacing: .02em;
+  color: color-mix(in srgb, var(--accent) 45%, #ffffff);
+}
+
+.profile {
+  margin-top: 2.6mm;
+  font-size: 9pt;
+  line-height: 1.5;
+  color: rgba(233, 238, 242, .86);
+}
+.profile strong { color: #fff; }
+
+/* Columns */
+
+.side, .main { min-height: 0; overflow: hidden; }
+
+.side {
+  background: var(--side-bg);
+  padding: 6mm 6mm 6mm var(--pad);
+  display: flex;
+  flex-direction: column;
+  gap: 4.6mm;
+}
+
+.main {
+  padding: 6mm var(--pad) 6mm 6.5mm;
+  display: flex;
+  flex-direction: column;
+  gap: 6mm;
+  font-size: 8.5pt
+}
+
+h2 {
+  font-size: 8.4pt;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 2.2mm;
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+}
+h2::after { content: ""; flex: 1; height: .3mm; background: var(--rule); }
+
+h3 { font-size: 9pt; font-weight: 700; color: var(--ink); line-height: 1.3; }
+h4 { font-size: 8.4pt; font-weight: 700; color: var(--ink); }
+
+/* Sidebar blocks */
+
+.contact { list-style: none; display: grid; gap: 1.3mm; }
+.contact li { display: flex; align-items: center; gap: 2.4mm; overflow-wrap: anywhere; }
+.icon { width: 3.6mm; height: 3.6mm; flex: none; color: var(--accent); }
+.icon.tiny { width: 2.6mm; height: 2.6mm; vertical-align: -.2mm; margin-left: .6mm; }
+
+.skills { list-style: none; display: grid; gap: 1.1mm; }
+.skills li { position: relative; padding-left: 4mm; color: var(--ink); font-weight: 500; }
+.skills li::before {
+  content: ""; position: absolute; left: 0; top: .42em;
+  width: 1.8mm; height: 1.8mm; border-radius: 50%;
+  border: .45mm solid var(--accent);
+}
+
+.toolgroup + .toolgroup { margin-top: 2mm; }
+.toolgroup h4 { margin-bottom: 1mm; font-weight: 600; color: var(--muted); font-size: 7.6pt; letter-spacing: .06em; text-transform: uppercase; }
+.chips { list-style: none; display: flex; flex-wrap: wrap; gap: .9mm; }
+.chips li {
+  font-size: 7.2pt;
+  line-height: 1.2;
+  padding: .45mm 1.4mm;
+  border-radius: 1mm;
+  background: #fff;
+  border: .25mm solid var(--rule);
+  color: var(--ink);
+}
+
+.langs { list-style: none; display: grid; gap: 1.1mm; }
+.langs li { display: grid; grid-template-columns: 1fr 17mm 5mm; align-items: center; column-gap: 2.2mm; }
+.lang { color: var(--ink); font-weight: 500; }
+.lvl { color: var(--muted); font-weight: 600; font-size: 7.4pt; letter-spacing: .05em; text-align: right; }
+.meter { display: grid; grid-template-columns: repeat(6, 1fr); gap: .6mm; }
+.meter i { height: 1.2mm; border-radius: .6mm; background: var(--rule); }
+.meter i.on { background: var(--accent); }
+.note { margin-top: 2.2mm; font-size: 7.3pt; color: var(--muted); }
+.note a { color: var(--accent); font-weight: 600; }
+
+.stamp { margin-top: auto; font-size: 7.3pt; color: var(--muted); letter-spacing: .04em; }
+
+/* Timeline */
+
+.timeline { --tl-gap: 2.5mm; --tl-ov: .4mm; display: grid; gap: var(--tl-gap); }
+.entry { display: grid; grid-template-columns: 11mm 1fr; column-gap: 3.5mm; position: relative; }
+.dates {
+  display: flex; flex-direction: column;
+  font-size: 7.6pt; font-weight: 600; line-height: 1.35;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  padding-top: .35mm;
+  text-align: right;
+}
+.dates .to { color: var(--muted); font-weight: 500; }
+
+/* Each entry draws its circle plus a line down to the next entry's circle (across the gap),
+   so the line is continuous and stops at the last entry. Segments run --tl-ov past their end
+   and overlap the next one: segments that only touch show a faint seam in print. */
+.body { position: relative; padding-left: 4mm; }
+.body::before {
+  content: ""; position: absolute; z-index: 1; left: -1.1mm; top: 1.1mm;
+  width: 1.9mm; height: 1.9mm; border-radius: 50%;
+  background: #fff; border: .5mm solid var(--accent);
+}
+.body::after {
+  content: ""; position: absolute; left: -.3mm; top: 2mm;
+  width: .3mm; height: calc(100% + var(--tl-gap) + var(--tl-ov));
+  background: var(--rule);
+}
+.entry:last-child .body::after { display: none; }
+
+/* Branch line for items linked to a parent entry with "via" (see branches() in render.js).
+   Main line centre is at x = -.15mm, circle centre at y = 2.05mm, both relative to .body.
+   Every branch segment is the same box (x .8mm to 3.75mm) drawing its right border, the
+   straight ones as well as the elbows: browsers round borders and backgrounds to device
+   pixels differently, so mixing the two made the line jog and change width in print. */
+.entry { --rail: color-mix(in srgb, var(--accent) 45%, #ffffff); }
+.rail { position: absolute; left: .8mm; width: 2.95mm; border: 0 solid var(--rail); border-right-width: .3mm; }
+.rail.up { top: 0; height: 2.05mm; }
+.rail.down { top: 2.05mm; height: calc(100% - 2.05mm + var(--tl-gap) + var(--tl-ov)); }
+.rail.both { top: 0; height: calc(100% + var(--tl-gap) + var(--tl-ov)); }
+.rail.elbow-down { top: 1.9mm; height: calc(100% - 1.9mm + var(--tl-gap) + var(--tl-ov)); border-top-width: .3mm; border-top-right-radius: 1.6mm; }
+.rail.elbow-up { top: 0; height: 2.2mm; border-bottom-width: .3mm; border-bottom-right-radius: 1.6mm; }
+.rail.elbow-both { top: 0; height: calc(100% + var(--tl-gap) + var(--tl-ov)); }
+.rail.elbow-both::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 100%; border-top: .3mm solid var(--rail); }
+.rail-dot {
+  position: absolute; z-index: 1; left: 2.85mm; top: 1.3mm;
+  width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--accent);
+}
+.br-parent .body, .br-sub .body, .br-pass .body { padding-left: 7.2mm; }
+
+/* A break ("gap": true, e.g. leave): muted text; the timeline is drawn as usual. */
+.entry.gap .dates, .entry.gap .dates .to { color: var(--muted); font-weight: 500; }
+.entry.gap h3 { color: var(--muted); font-weight: 600; font-style: italic; }
+.entry.gap .body p { color: var(--muted); }
+.br-sub .body::before { display: none; }
+
+.body header { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+.org { color: var(--org, var(--accent)); font-weight: 600; text-align: right; white-space: nowrap; }
+.org .logo {
+  display: inline-block; width: 3.4mm; height: 3.4mm; margin-right: 1.3mm;
+  object-fit: contain; vertical-align: -.75mm;
+}
+.org .logo.after { margin-right: 0; margin-left: 1.3mm; }
+.body p { margin-top: .2mm; }
+
+.thesis a { font-weight: 700; color: var(--ink); }
+.thesis em { color: var(--text); }
+
+/* Competences and publications */
+
+.comps { display: grid; gap: 1.4mm; }
+.comp { display: grid; grid-template-columns: 30mm 1fr; column-gap: 3.5mm; }
+.side .comp { grid-template-columns: 1fr; }
+.side .comp + .comp { margin-top: 1mm; }
+.jobtitle .sep { display: inline-block; width: 1.3mm; height: 1.3mm; margin: 0 2.6mm; border-radius: 50%; background: currentColor; vertical-align: .55mm; }
+.comp h4 { color: var(--ink); }
+
+.pub h4 { font-size: 8.8pt; }
+.side .pub h4 { font-size: 8.3pt; line-height: 1.3; margin-bottom: .6mm; }
+.pub + .pub { margin-top: 1.6mm; }
+.pub p { color: var(--muted); font-size: 7.8pt; }
+
+/* Denser variant for longer content: "density": "compact" in the data file */
+
+.compact { font-size: 7.9pt; line-height: 1.36; }
+.compact .top { padding: 6mm 0 6.5mm; }
+.compact h1 { font-size: 20pt; }
+.compact .jobtitle { font-size: 9.6pt; }
+.compact .profile { font-size: 8pt; margin-top: 2mm; }
+.compact .side, .compact .main { padding-top: 5mm; padding-bottom: 5mm; gap: 3.4mm; }
+.compact h2 { margin-bottom: 1.8mm; }
+.compact h3 { font-size: 8.6pt; }
+.compact .org { font-size: 7.7pt; }
+.compact .timeline { --tl-gap: 1.5mm; }
+.compact .comps { gap: .9mm; }
+.compact .contact { gap: 1.1mm; }
+.compact .skills { gap: .8mm; }
+.compact .langs { gap: .9mm; }
+
+@page { size: A4; margin: 0; }
+/* Firefox rounds the PDF page up to whole points (596 x 842pt for A4) but draws an explicit
+   A4 page (595.3pt) inside it, leaving a white hairline at the right edge. Let Firefox use
+   the paper chosen in its print dialog instead: choose A4 there (the default may be US
+   Letter, which crops the page). */
+@supports (-moz-appearance: none) {
+  @page { size: auto; }
+}
+
+@media print {
+  html, body { background: #fff; }
+  /* Fill the paper width (it can be a fraction of a mm over 210mm). Lines can only get
+     wider, so this never changes the pagination done on screen. */
+  .page { margin: 0; box-shadow: none; break-after: page; width: auto; min-width: 210mm; }
+  .page:last-child { break-after: auto; }
+}

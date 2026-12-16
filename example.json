@@ -1,0 +1,241 @@
+{
+  "name": "Marie Skłodowska-Curie",
+  "title": [
+    "Physicist",
+    "Chemist",
+    "Nobel laureate 1903 & 1911"
+  ],
+  "profile": "Experimental physicist and chemist who coined the term **radioactivity** and showed it to be a property of the atom itself. Co-discoverer of polonium and radium, and the first person to win Nobel Prizes in two sciences. Equally at home with the electrometer, the crystallisation dish and the lecture hall, and experienced in building laboratories, field services and teams from nothing.",
+  "contact": [
+    {
+      "icon": "calendar",
+      "text": "Born 7 Nov 1867, Warsaw"
+    },
+    {
+      "icon": "pin",
+      "text": "Paris, France"
+    },
+    {
+      "icon": "briefcase",
+      "text": "Institut du Radium"
+    },
+    {
+      "icon": "mail",
+      "text": "glowing.reviews@radium.fr",
+      "url": "mailto:glowing.reviews@radium.fr"
+    },
+    {
+      "icon": "globe",
+      "text": "Wikipedia: Marie Curie",
+      "url": "https://en.wikipedia.org/wiki/Marie_Curie"
+    }
+  ],
+  "experience": [
+    {
+      "start": "1914",
+      "end": "1918",
+      "role": "Director of Radiology Service",
+      "org": "French Red Cross",
+      "url": "https://en.wikipedia.org/wiki/Little_Curies",
+      "text": "Set up mobile X-ray units (the \"petites Curies\") and some 200 fixed radiology posts for field hospitals in the First World War, and trained about 150 women as operators."
+    },
+    {
+      "start": "1906",
+      "end": "1934",
+      "role": "Professor of General Physics",
+      "org": "University of Paris",
+      "url": "https://en.wikipedia.org/wiki/University_of_Paris",
+      "text": "Succeeded Pierre Curie in his chair, the first woman to teach at the Sorbonne. Taught the first course on radioactivity anywhere."
+    },
+    {
+      "start": "1914",
+      "end": "1934",
+      "role": "Director, Curie Laboratory",
+      "org": "Institut du Radium",
+      "url": "https://en.wikipedia.org/wiki/Curie_Institute_(Paris)",
+      "text": "Founding director of the physics and chemistry laboratory. Built it into a leading centre of nuclear research; its staff included Irène and Frédéric Joliot-Curie.",
+      "via": "University of Paris"
+    },
+    {
+      "start": "1910",
+      "end": "1911",
+      "role": "Isolation of metallic radium",
+      "org": "Laboratory of the Faculty of Sciences",
+      "text": "With André Debierne, isolated radium as a pure metal by electrolysis of radium chloride. Prepared the first international radium standard (1911).",
+      "via": "University of Paris"
+    },
+    {
+      "start": "1900",
+      "end": "1906",
+      "role": "Lecturer in Physics",
+      "org": "École Normale Supérieure de Sèvres",
+      "url": "https://en.wikipedia.org/wiki/%C3%89cole_normale_sup%C3%A9rieure_de_jeunes_filles",
+      "text": "Taught physics to future women teachers and brought hands-on laboratory work into the course."
+    },
+    {
+      "start": "1897",
+      "end": "1906",
+      "role": "Researcher (with Pierre Curie)",
+      "org": "ESPCI Paris",
+      "url": "https://en.wikipedia.org/wiki/ESPCI_Paris",
+      "text": "Found that pitchblende was more radioactive than its uranium content allowed, and with it discovered **polonium** and **radium** (1898). Processed tonnes of ore residue by hand to obtain a decigram of radium chloride."
+    },
+    {
+      "start": "1894",
+      "end": "1897",
+      "role": "Research commission",
+      "org": "Society for the Encouragement of National Industry",
+      "text": "Paid study of the magnetic properties of tempered steels, carried out in the laboratory of Gabriel Lippmann."
+    },
+    {
+      "start": "1886",
+      "end": "1889",
+      "role": "Governess",
+      "org": "Żorawski family, Szczuki",
+      "text": "Private tutor, saving to fund her sister's medical studies in Paris."
+    }
+  ],
+  "education": [
+    {
+      "start": "1903",
+      "role": "Doctor of Physical Sciences",
+      "org": "University of Paris",
+      "url": "https://en.wikipedia.org/wiki/University_of_Paris",
+      "text": "Awarded \"très honorable\". The first doctorate in science earned by a woman in France.",
+      "thesis": {
+        "label": "Doctoral thesis",
+        "title": "Recherches sur les substances radioactives.",
+        "url": "https://archive.org/details/recherchessurles00curi"
+      }
+    },
+    {
+      "start": "1891",
+      "end": "1894",
+      "role": "Licence ès sciences, Physics and Mathematics",
+      "org": "University of Paris",
+      "url": "https://en.wikipedia.org/wiki/University_of_Paris",
+      "text": "Physics (1893), placed first. Mathematics (1894), placed second. Studied on an Alexandrowitch scholarship."
+    },
+    {
+      "start": "1889",
+      "end": "1891",
+      "role": "Clandestine higher education",
+      "org": "Flying University, Warsaw",
+      "url": "https://en.wikipedia.org/wiki/Flying_University",
+      "text": "Secret courses for students barred from the Russian-run universities. First laboratory practice at the Museum of Industry and Agriculture."
+    },
+    {
+      "start": "1883",
+      "role": "Secondary school",
+      "org": "Russian Gymnasium No. 3, Warsaw",
+      "text": "Graduated first in class with a gold medal, aged 15."
+    }
+  ],
+  "core_skills": [
+    "Radioactivity",
+    "Experimental physics",
+    "Radiochemistry",
+    "Medical radiology",
+    "Laboratory leadership"
+  ],
+  "tools": [
+    {
+      "name": "Instruments",
+      "items": [
+        "Piezoelectric quartz electrometer",
+        "Ionisation chamber",
+        "Spectroscope",
+        "X-ray apparatus"
+      ]
+    },
+    {
+      "name": "Methods",
+      "items": [
+        "Fractional crystallisation",
+        "Electrolysis",
+        "Atomic weight determination",
+        "Radioactivity standards"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "Polish",
+      "level": "C2",
+      "score": 6
+    },
+    {
+      "name": "French",
+      "level": "C2",
+      "score": 6
+    },
+    {
+      "name": "Russian",
+      "level": "C1",
+      "score": 5
+    },
+    {
+      "name": "German",
+      "level": "B2",
+      "score": 4
+    },
+    {
+      "name": "English",
+      "level": "B1",
+      "score": 3
+    }
+  ],
+  "languages_note": "",
+  "competences": [
+    {
+      "name": "Nobel Prize, Physics 1903",
+      "text": "Shared with Pierre Curie and Henri Becquerel, for research on radiation phenomena."
+    },
+    {
+      "name": "Nobel Prize, Chemistry 1911",
+      "text": "For the discovery of radium and polonium and the isolation of radium."
+    }
+  ],
+  "publications": [
+    {
+      "title": "Sur une substance nouvelle radio-active, contenue dans la pechblende",
+      "authors": "P. Curie, M. Curie",
+      "venue": "Comptes rendus 127, 1898"
+    },
+    {
+      "title": "Sur une nouvelle substance fortement radio-active, contenue dans la pechblende",
+      "authors": "P. Curie, M. Curie, G. Bémont",
+      "venue": "Comptes rendus 127, 1898"
+    },
+    {
+      "title": "Traité de radioactivité",
+      "authors": "M. Curie",
+      "venue": "Gauthier-Villars, 1910"
+    },
+    {
+      "title": "La radiologie et la guerre",
+      "authors": "M. Curie",
+      "venue": "Félix Alcan, 1921"
+    }
+  ],
+  "titles": {
+    "competences": "Honours"
+  },
+  "layout": {
+    "side": [
+      "contact",
+      "core_skills",
+      "tools",
+      "languages",
+      "publications"
+    ],
+    "main": [
+      "experience",
+      "education",
+      "competences"
+    ]
+  },
+  "accent": "#2f6f5e",
+  "show_date": false,
+  "sub_order": "parent_last"
+}

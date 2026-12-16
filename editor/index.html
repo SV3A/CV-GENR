@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV editor</title>
+<link rel="stylesheet" href="/lib/style.css">
+<link rel="stylesheet" href="/lib/themes.css">
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header class="bar">
+  <div class="group">
+    <label class="file">
+      <span class="lbl">File</span>
+      <select id="file"></select>
+    </label>
+    <button id="saveas" type="button" title="Save a copy under a new name">Save as...</button>
+    <button id="save" type="button" class="primary" title="Save (Cmd/Ctrl+S)">Save</button>
+    <span id="status" class="status"></span>
+  </div>
+  <div class="group">
+    <button id="undo" type="button" title="Undo (Cmd/Ctrl+Z)">Undo</button>
+    <button id="redo" type="button" title="Redo (Cmd/Ctrl+Shift+Z)">Redo</button>
+  </div>
+  <div class="group">
+    <span id="pages" class="status"></span>
+    <button id="export" type="button" title="Write a self-contained HTML file to dist/">Export HTML</button>
+    <button id="print" type="button" title="Print or save as PDF (A4, no margins, background graphics on)">Print / PDF</button>
+  </div>
+</header>
+
+<div class="workspace">
+  <div id="canvas" class="canvas">
+    <div id="cv"></div>
+    <div id="itembar" class="itembar" hidden>
+      <button type="button" data-act="up" title="Move up">Up</button>
+      <button type="button" data-act="down" title="Move down">Down</button>
+      <button type="button" data-act="add" title="Add a new item after this one">Add</button>
+      <button type="button" data-act="addchip" title="Add an item to this group">Add item</button>
+      <button type="button" data-act="dup" title="Duplicate">Copy</button>
+      <button type="button" data-act="break" title="Start this item on a new page">Page break</button>
+      <button type="button" data-act="del" class="danger" title="Delete">Delete</button>
+    </div>
+  </div>
+
+  <aside class="panel">
+    <nav class="tabs">
+      <button type="button" data-tab="item" class="on">Selected</button>
+      <button type="button" data-tab="doc">Document</button>
+      <button type="button" data-tab="sections">Sections</button>
+    </nav>
+    <div id="tab-item" class="tab"></div>
+    <div id="tab-doc" class="tab" hidden></div>
+    <div id="tab-sections" class="tab" hidden></div>
+    <p class="hint">
+      Click text on the page to edit it. Click an item to select it, then use the bar above it
+      or the Selected tab. The + next to a section title adds an item.
+      Text accepts **bold** and [label](url).
+    </p>
+  </aside>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+<input id="photofile" type="file" accept="image/*" hidden>
+<input id="logofile" type="file" accept="image/*" hidden>
+
+<script src="/lib/render.js"></script>
+<script src="editor.js"></script>
+</body>
+</html>

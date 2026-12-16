@@ -1,0 +1,11 @@
+# Your own CV data, photos and exports stay local.
+# Only the sample data is tracked.
+*.json
+!example.json
+*.json.bak
+assets/
+dist/
+
+# System and Python files
+.DS_Store
+__pycache__/

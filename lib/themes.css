@@ -1,0 +1,175 @@
+/*
+ * Alternative looks, chosen with "theme" in the data file (Document tab in the editor).
+ * Each theme only overrides lib/style.css, scoped by a class on the CV root
+ * (.theme-<name>), so the layout and pagination code stay the same. A data file's
+ * "accent" still wins over a theme's default accent.
+ */
+
+/* ---------- Classic: serif, white header, thin rules, small square markers ---------- */
+
+.theme-classic {
+  --accent: #7a2430;
+  --ink: #1b1b1b;
+  --text: #2a2a2a;
+  --muted: #6e6a66;
+  --rule: #cfcac4;
+  --side-bg: transparent;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+.theme-classic .page { font-size: 8.5pt; }
+.theme-classic .page.compact { font-size: 8.1pt; }
+
+.theme-classic .top {
+  background: none;
+  color: var(--ink);
+  margin: 0 var(--pad);
+  padding: 8mm 0 5mm;
+  border-bottom: .35mm solid var(--ink);
+  grid-template-columns: 1fr auto;
+}
+.theme-classic .photo {
+  order: 2;
+  width: 26mm; height: 26mm;
+  border: 0;
+  border-radius: 50%;
+}
+.theme-classic .intro { padding: 0; }
+.theme-classic h1 { color: var(--ink); font-weight: 600; font-size: 25pt; letter-spacing: 0; }
+.theme-classic .jobtitle {
+  color: var(--accent);
+  text-transform: none;
+  font-variant: small-caps;
+  letter-spacing: .06em;
+  font-weight: 400;
+  font-size: 11.5pt;
+}
+.theme-classic .profile { color: var(--text); font-style: italic; font-size: 8.7pt; }
+.theme-classic .profile strong { color: var(--ink); }
+.theme-classic .jobtitle .sep { width: 1mm; height: 1mm; }
+
+.theme-classic .side { border-right: .25mm solid var(--rule); padding-right: 5mm; }
+
+.theme-classic h2 {
+  color: var(--ink);
+  text-transform: none;
+  font-variant: small-caps;
+  font-size: 11pt;
+  font-weight: 600;
+  letter-spacing: .05em;
+  border-bottom: .25mm solid var(--rule);
+  padding-bottom: .4mm;
+  margin-bottom: 1.8mm;
+}
+.theme-classic h2::after { display: none; }
+.theme-classic h3 { font-weight: 600; font-size: 9.2pt; }
+
+.theme-classic .skills li { padding-left: 3.4mm; font-weight: 400; }
+.theme-classic .skills li::before {
+  top: .62em; width: 1.6mm; height: .3mm; border: 0; border-radius: 0; background: var(--accent);
+}
+
+.theme-classic .toolgroup h4 { text-transform: none; font-variant: small-caps; letter-spacing: .04em; font-size: 8.6pt; color: var(--ink); }
+.theme-classic .chips { gap: 0; display: block; }
+.theme-classic .chips li {
+  display: inline; background: none; border: 0; padding: 0;
+  font-size: inherit; line-height: inherit; color: var(--text);
+}
+.theme-classic .chips li:not(:last-child)::after { content: ", "; }
+
+.theme-classic .meter i { border-radius: 0; height: .9mm; }
+.theme-classic .lvl { font-weight: 400; font-variant: small-caps; }
+
+.theme-classic .dates { font-weight: 400; font-style: italic; color: var(--text); }
+.theme-classic .entry { --rail: var(--rule); }
+.theme-classic .body::before {
+  left: -.85mm; top: 1.35mm; width: 1.4mm; height: 1.4mm;
+  border: 0; border-radius: 0; background: var(--ink);
+}
+.theme-classic .rail-dot { border-radius: 0; background: var(--muted); left: 2.95mm; top: 1.4mm; width: 1.3mm; height: 1.3mm; }
+.theme-classic .rail[class*="elbow"] { border-radius: 0; }
+.theme-classic .org { font-weight: 400; font-style: italic; }
+.theme-classic .entry.gap h3 { font-style: italic; font-weight: 400; }
+
+.theme-classic .comp h4 { font-weight: 600; }
+.theme-classic .stamp, .theme-classic .note { font-style: italic; }
+
+/* ---------- Swiss: grotesque type, white page, black rules, no ornaments ---------- */
+
+.theme-swiss {
+  --accent: #d1301f;
+  --ink: #000;
+  --text: #1a1a1a;
+  --muted: #707070;
+  --rule: #000;
+  --side-bg: transparent;
+  --side-w: 58mm;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.theme-swiss .top {
+  background: none;
+  color: var(--ink);
+  align-items: end;
+  padding: 9mm 0 5mm;
+}
+.theme-swiss .photo {
+  justify-self: start;
+  margin-left: var(--pad);
+  width: 30mm; height: 36mm;
+  border: 0; border-radius: 0;
+  filter: grayscale(1);
+}
+.theme-swiss .intro { padding-left: 6.5mm; }
+.theme-swiss h1 { color: #000; font-size: 30pt; font-weight: 700; letter-spacing: -.03em; line-height: 1; }
+.theme-swiss .jobtitle {
+  color: #000; text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 12pt; margin-top: 1.6mm;
+}
+.theme-swiss .jobtitle .sep { width: auto; height: auto; margin: 0 1.6mm; background: none; border-radius: 0; vertical-align: 0; }
+.theme-swiss .jobtitle .sep::before { content: "/"; color: var(--accent); }
+.theme-swiss .profile { color: var(--text); font-size: 8.6pt; line-height: 1.45; }
+.theme-swiss .profile strong { color: var(--ink); }
+
+.theme-swiss .side { padding-right: 4mm; }
+.theme-swiss h2 {
+  color: #000;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 10.5pt;
+  font-weight: 700;
+  border-top: .7mm solid #000;
+  padding-top: 1.2mm;
+  margin-bottom: 2mm;
+}
+.theme-swiss h2::after { display: none; }
+
+.theme-swiss .skills li { padding-left: 0; font-weight: 400; }
+.theme-swiss .skills li::before { display: none; }
+
+.theme-swiss .toolgroup h4 { text-transform: none; letter-spacing: 0; color: #000; font-weight: 700; font-size: 8pt; }
+.theme-swiss .chips { gap: 0; display: block; }
+.theme-swiss .chips li {
+  display: inline; background: none; border: 0; padding: 0;
+  font-size: inherit; line-height: inherit; color: var(--text);
+}
+.theme-swiss .chips li:not(:last-child)::after { content: " / "; color: var(--muted); }
+
+.theme-swiss .meter i { border-radius: 0; height: 1.4mm; background: #e2e2e2; }
+.theme-swiss .meter i.on { background: #000; }
+.theme-swiss .lvl { color: #000; font-weight: 700; letter-spacing: 0; }
+.theme-swiss .lang { font-weight: 400; }
+
+/* No timeline graphics on the main line; a branch is just a plain vertical rule beside its
+   sub-entries, so they still read as a group. */
+.theme-swiss .entry { --rail: #000; grid-template-columns: 11mm 1fr; }
+.theme-swiss .dates { font-weight: 700; text-align: left; }
+.theme-swiss .dates .to { font-weight: 400; }
+.theme-swiss .body::before, .theme-swiss .body::after { display: none; }
+.theme-swiss .body, .theme-swiss .br-parent .body { padding-left: 0; }
+.theme-swiss .br-sub .body, .theme-swiss .br-pass .body { padding-left: 4mm; }
+.theme-swiss .rail { left: -2mm; } /* line (its right border) at .65-.95mm */
+.theme-swiss .rail-dot, .theme-swiss .rail[class*="elbow"] { display: none; }
+.theme-swiss h3 { font-size: 9.2pt; }
+.theme-swiss .org { font-weight: 400; }
+
+.theme-swiss .comp h4 { font-weight: 700; }
+.theme-swiss .note a { color: #000; text-decoration: underline; }
